@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Internet Programming Portal</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#0f172a,#2563eb);
+color:white;
+scroll-behavior:smooth;
+}
+
+nav{
+position:sticky;
+top:0;
+background:rgba(0,0,0,.35);
+padding:18px;
+text-align:center;
+}
+
+nav a{
+color:#7dd3fc;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:white;
+}
+
+section{
+min-height:100vh;
+padding:70px 10%;
+}
+
+h1{
+font-size:45px;
+margin-bottom:15px;
+}
+
+h2{
+font-size:34px;
+margin-bottom:20px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.card{
+background:rgba(255,255,255,.08);
+padding:25px;
+border-radius:14px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.button{
+display:inline-block;
+margin-top:30px;
+padding:14px 28px;
+background:linear-gradient(90deg,#06b6d4,#2563eb);
+color:white;
+text-decoration:none;
+border-radius:8px;
+}
+
+.button:hover{
+transform:scale(1.04);
+}
+
+.demo{
+margin-top:30px;
+background:rgba(255,255,255,.08);
+padding:25px;
+border-radius:14px;
+}
+
+button{
+padding:12px 18px;
+border:none;
+border-radius:8px;
+margin-top:15px;
+cursor:pointer;
+}
+
+footer{
+margin-top:50px;
+padding:20px;
+text-align:center;
+background:rgba(0,0,0,.3);
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#html">HTML</a>
+<a href="#css">CSS</a>
+<a href="#js">JavaScript</a>
+<a href="#web">Web Tech</a>
+</nav>
+
+
+<!-- PAGE 1 -->
+<section id="home">
+
+<h1>Internet Programming Portal</h1>
+
+<p>
+A single-file educational portal demonstrating key concepts of modern web development.
+</p>
+
+<div class="cards">
+
+<div class="card">
+<h3>HTML</h3>
+<p>Web page structure.</p>
+</div>
+
+<div class="card">
+<h3>CSS</h3>
+<p>Styling and layouts.</p>
+</div>
+
+<div class="card">
+<h3>JavaScript</h3>
+<p>Interactivity.</p>
+</div>
+
+</div>
+
+<a href="#html" class="button">
+Start Learning
+</a>
+
+<footer>
+Developed by Arnav <br>
+Open Elective Project – Internet Programming
+</footer>
+
+</section>
+
+
+
+<!-- PAGE 2 -->
+<section id="html">
+
+<h2>HTML Fundamentals</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Semantic Tags</h3>
+<p>header, nav, section, footer</p>
+</div>
+
+<div class="card">
+<h3>Hyperlinks</h3>
+<p>Internal and external linking</p>
+</div>
+
+</div>
+
+<p style="margin-top:30px">
+External Resource:
+<a href="https://developer.mozilla.org"
+target="_blank"
+style="color:#7dd3fc;">
+MDN Web Docs
+</a>
+</p>
+
+<a href="#css" class="button">
+Next → CSS
+</a>
+
+<footer>
+Developed by Arnav <br>
+Open Elective Project – Internet Programming
+</footer>
+
+</section>
+
+
+
+<!-- PAGE 3 -->
+<section id="css">
+
+<h2>CSS Styling</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Selectors</h3>
+<p>Targeting elements</p>
+</div>
+
+<div class="card">
+<h3>Flexbox</h3>
+<p>Responsive layouts</p>
+</div>
+
+<div class="card">
+<h3>Animations</h3>
+<p>Hover effects used here</p>
+</div>
+
+</div>
+
+<a href="#js" class="button">
+Next → JavaScript
+</a>
+
+<footer>
+Developed by Arnav <br>
+Open Elective Project – Internet Programming
+</footer>
+
+</section>
+
+
+
+<!-- PAGE 4 -->
+<section id="js">
+
+<h2>JavaScript and DOM</h2>
+
+<p>JavaScript makes websites interactive.</p>
+
+<div class="demo">
+<h3>Simple DOM Demo</h3>
+
+<p>Button Click Count</p>
+
+<h1 id="count">0</h1>
+
+<button onclick="increaseCount()">
+Click Me
+</button>
+
+</div>
+
+<a href="#web" class="button">
+Next → Web Tech
+</a>
+
+<footer>
+Developed by Arnav <br>
+Open Elective Project – Internet Programming
+</footer>
+
+</section>
+
+
+
+<!-- PAGE 5 -->
+<section id="web">
+
+<h2>Web Technologies</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>HTTP</h3>
+<p>Client-server communication</p>
+</div>
+
+<div class="card">
+<h3>APIs</h3>
+<p>Data exchange systems</p>
+</div>
+
+<div class="card">
+<h3>Cloud Web Apps</h3>
+<p>Modern web platforms</p>
+</div>
+
+</div>
+
+<p style="margin-top:30px">
+External Resource:
+<a href="https://www.w3schools.com"
+target="_blank"
+style="color:#7dd3fc;">
+W3Schools
+</a>
+</p>
+
+<a href="#home" class="button">
+Back To Home
+</a>
+
+<footer>
+Developed by Arnav <br>
+Open Elective Project – Internet Programming
+</footer>
+
+</section>
+
+
+<script>
+function increaseCount(){
+let c=document.getElementById("count");
+c.innerHTML=parseInt(c.innerHTML)+1;
+}
+</script>
+
+</body>
+</html>
